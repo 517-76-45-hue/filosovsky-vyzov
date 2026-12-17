@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Философский вызов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">ФИЛОСОФСКИЙ ВЫЗОВ</p>
+        <h1>Кто ты в мире идей?</h1>
+      </div>
+      <div class="score" aria-label="Счет">
+        <span id="scoreValue">0</span>
+        <small>баллов</small>
+      </div>
+    </header>
+
+    <section id="quiz" class="card" aria-live="polite">
+      <div class="progress-track"><div id="progress" class="progress"></div></div>
+      <p id="questionNumber" class="question-number">ВОПРОС 1 ИЗ 5</p>
+      <h2 id="questionText">Выберите ответ</h2>
+      <div id="answers" class="answers"></div>
+      <p id="feedback" class="feedback"></p>
+      <button id="nextButton" class="next-button" disabled>Далее</button>
+    </section>
+
+    <section id="result" class="card result hidden">
+      <p class="eyebrow">РЕЗУЛЬТАТ</p>
+      <div id="resultIcon" class="result-icon">∞</div>
+      <h2 id="resultTitle"></h2>
+      <p id="resultText"></p>
+      <button id="restartButton" class="next-button">Играть снова</button>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
